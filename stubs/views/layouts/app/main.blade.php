@@ -1,18 +1,18 @@
-<main id="main" class="flex flex-col flex-grow lg:ml-64 mt-16">
-    <div class="flex items-center justify-between bg-white px-4 py-2 mt-4 mx-6 border border-gray-200 rounded-lg">
+<main id="main" class="flex flex-col flex-grow mt-24">
+    <div class="flex items-center justify-between flex-wrap px-6">
         {{-- Page Title --}}
-        <div id="page-title" class="text-xl font-heading">
+        <div id="page-title" class="text-4xl text-slate-700 font-bold font-heading">
             @yield('page-title')
         </div>
 
-        {{-- Breadcrumbs --}}
-        <div id="page-breadcrumbs" class="hidden md:block pl-4 text-sm">
-            @include('layouts.app.breadcrumbs')
+        {{-- Page Top Right Content --}}
+        <div class="pl-4">
+            @yield('page-top-right-content')
         </div>
     </div>
 
     {{-- Page Content --}}
-    <div class="px-4 pt-4 pb-8 bg-white mx-6 my-4">
+    <div class="px-6 pt-6 pb-8">
         @yield('content')
     </div>
 </main>

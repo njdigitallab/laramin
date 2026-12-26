@@ -4,7 +4,6 @@
 - [Installation](#Installation)
 - [Getting Started](#Getting-Started)
 - [Styling](#Styling)
-- [Menu](#Menu)
 - [Authentication](#Authentication)
 
 ## About
@@ -52,16 +51,6 @@ That's it! You now have a starter admin template to work with.
 ## Styling
 
 While the markup is tailored towards tailwindcss, you can easily remove the classes from the blade files and add your own classes. You will have to reconfigure your app.css file to suit your setup.
-
-## Menu
-
-If the current url matches a menu item, it will automatically be marked as active. However, you may be on a page that does not have a url matching a menu item but you want to keep a parent menu open. To do this, add the following to your blade file.
-
-```html
-@section('header-js')
-    var menuId = 'users';
-@endsection
-```
 
 The `menuId` variable must be set to match main menu id defined in the `sidebar` file.
 
